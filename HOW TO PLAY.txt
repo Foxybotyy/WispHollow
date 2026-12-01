@@ -1,0 +1,45 @@
+WISP HOLLOW
+A cosy open-world walk: a stone water mill on a misty pond, a redwood river with a waterfall,
+and a floating rune crystal whose wisps have wandered off into the forest.
+
+START
+  Double-click "Play Wisp Hollow.bat" in this folder.
+  Loading takes about 10-15 seconds while the hollow grows its moss, ferns and grass.
+
+CONTROLS
+  Mouse ............... look around
+  W A S D / arrows .... walk
+  Shift ............... run
+  Space ............... jump
+  Ctrl or C ........... crouch
+  E or left click ..... use / interact (prompts appear at the bottom of the screen)
+  F ................... lantern
+  J or Tab ............ journal
+  Esc ................. pause menu (time of day, weather, mouse speed, field of view, fullscreen, quit)
+  F11 ................. fullscreen on/off
+  F12 ................. take a photo (saved to Pictures\Wisp Hollow)
+  In the rowing boat:   W/S row, A/D turn, E to step out
+
+THINGS TO DO (the journal has 16 discoveries)
+  - The mill: open the door, light the stove, make a pot of tea, rock in the chair by the fire,
+    light the lamps, climb to the loft and sleep until morning (or nightfall).
+  - Walk to the end of the dock and feed the fish, or take the rowing boat out on the pond.
+  - Follow the river up through the redwoods to the waterfall.
+  - Find the floating crystal in the stone circle to the west. Catch the glowing wisps you meet
+    and they fly home to it. Bring all seven back and see what happens.
+  - Play the toadstools near the waterfall path. Each one rings a different note.
+  - Light the campfire east of the pond, swing on the swing in the meadow,
+    listen to the rain on the roof, and stay up for the stars.
+
+TIME AND WEATHER
+  A full day lasts 36 minutes. The sky changes by itself: mostly clear, with spells of mist
+  and the odd rain shower. You can also pick Dawn, Day, Golden hour, Dusk or Night, and
+  Clear, Mist or Rain, from the pause menu. Weather you choose holds for about 15 minutes.
+  Your journal is saved automatically.
+
+PERFORMANCE
+  The game uses Godot's Forward+ Vulkan renderer: SDFGI global illumination, volumetric fog,
+  screen-space reflections, and FSR 2 upscaling at 80 % render scale.
+  On an RTX 5060 Ti it runs at about 42-50 fps at 2560x1417.
+
+Made with Godot Engine 4.7 and Blender, with CC0 / CC-BY assets. See CREDITS.txt.

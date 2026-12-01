@@ -1,0 +1,39 @@
+WISP HOLLOW - CREDITS
+
+Engine
+  Godot Engine 4.7.2 - MIT License - https://godotengine.org
+  Blender 5.2 was used to build the mill, trees, boat, bridges, dock, crystal, toadstools and fish.
+
+3D models and textures - Poly Haven (https://polyhaven.com) - CC0 1.0 (public domain)
+  Models: Rockingchair_01, painted_wooden_bench, planter_pot_clay, pot_enamel_01, potted_plant_02,
+    round_wooden_table_01, scandinavian_masonry_heater, spinning_wheel_01, stone_fire_pit, tea_set_01,
+    throw_pillows_01, vintage_day_bed, vintage_oil_lamp, wall_clock, watering_can_metal_01,
+    wicker_basket_01, wooden_axe, wooden_barrels_01, wooden_bookshelf_worn, wooden_bowl_01,
+    wooden_bucket_01, wooden_crate_01, wooden_lantern_01, wooden_stool_01, boulder_01, celandine_01,
+    dandelion_01, dead_tree_trunk, dry_branches_medium_01, fern_02, nettle_plant, rock_moss_set_01,
+    rock_moss_set_02, root_cluster_01, shrub_02, shrub_03, stone_01, tree_stump_01
+  Foliage atlases: fir_sapling_medium, grass_medium_01, island_tree_02, tree_small_02
+  Textures: leafy_grass, forest_leaves_04, forrest_ground_01, rocky_trail, ganges_river_pebbles,
+    rock_face_03, mossy_rock, mossy_stone_wall, plastered_stone_wall, plastered_wall_04,
+    clay_roof_tiles_02, dark_wood, distressed_painted_planks, medieval_wood, old_planks_02,
+    old_wooden_floor_01, metasequoia_bark, pine_bark, bark_platanus, bark_willow
+
+Sound
+  "Stream Sounds" by kurt - CC-BY 3.0
+      https://opengameart.org/content/stream-sounds
+  "Running Water - background noise" by HippoDevelopment - CC-BY 3.0
+      https://opengameart.org/content/running-water-background-noise
+      (both trimmed, looped and mixed for the river and waterfall ambience;
+       licence: https://creativecommons.org/licenses/by/3.0/)
+  "Fireplace Sound loop" by PagDev - CC0 - https://opengameart.org/content/fireplace-sound-loop
+  "Fire Crackling" by AntumDeluge - CC0 - https://opengameart.org/content/fire-crackling
+  "Rain (loopable)" by Ylmir - CC0 - https://opengameart.org/content/rain-loopable
+  "Forest Ambience" by TinyWorlds - CC0 (daytime birdsong, looped)
+      https://opengameart.org/content/forest-ambience
+  "Crickets Ambient Noise - loopable" by Wolfgang_ - CC0
+      https://opengameart.org/content/crickets-ambient-noise-loopable
+  Impact Sounds and RPG Audio by Kenney (https://kenney.nl) - CC0
+
+Fonts
+  IM Fell English by Igino Marini - SIL Open Font License 1.1 (see game/assets/fonts/OFL-IMFell.txt)
+  Figtree by Erik Kennedy - SIL Open Font License 1.1 (see game/assets/fonts/OFL-Figtree.txt)

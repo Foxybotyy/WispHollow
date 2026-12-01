@@ -1,0 +1,17 @@
+# Godot import cache (rebuilt on first run)
+game/.godot/
+game/override.cfg
+# Godot engine binary: download it into engine/ (see README)
+engine/
+# raw downloads, caches, renders and videos (videos are on the Releases page)
+source/dl/
+source/cache/
+source/shots/
+source/preview/
+source/video/
+source/*.png
+source/*.jpg
+source/tools/.venv/
+__pycache__/
+*.mp4
+*.avi
